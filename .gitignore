@@ -17,6 +17,7 @@
 
 # User interface resources
 *.bmp
+*.ico
 
 # Log files
 # Terminal logs, strategy tester logs, and custom logs from Print() functions.
