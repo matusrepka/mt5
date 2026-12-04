@@ -1,5 +1,13 @@
 # MetaTrader 5 and MQL5 gitignore template
 # Project homepage: https://www.metatrader5.com/en
+# Source> https://github.com/github/gitignore/blob/main/community/MetaTrader5.gitignore
+
+# Excluded folders:
+# Experts/
+# Images/
+# Include/
+# Profiles/
+# indicators/
 
 # Compiled MQL5 executables (binaries)
 # These are generated from .mq5 source files and should not be committed.
