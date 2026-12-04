@@ -15,6 +15,9 @@
 # For MQL4 compatibility if you also manage MT4 projects in a similar structure
 *.ex4
 
+# User interface resources
+*.bmp
+
 # Log files
 # Terminal logs, strategy tester logs, and custom logs from Print() functions.
 *.log
